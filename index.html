@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Городская пекарня — осетинские пироги и пицца в Москве</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute">
+<symbol id="pie" viewBox="0 0 64 64"><path d="M22 17q-5-4 0-9m10 8q-5-5 1-13m9 14q-4-4 1-9M5 34C9 15 55 15 59 34M4 35q4-5 9 0t9 0 10 0 10 0 9 0 9 0l-6 17q-22 8-44 0ZM16 42l2 7m8-6 1 8m11-8-1 8m11-9-2 7M21 29l4-3m5 4 4-4m6 4 3-2"/></symbol>
+<symbol id="bag" viewBox="0 0 24 24"><path d="M4 7h16l1 14H3ZM8 10V6a4 4 0 0 1 8 0v4"/></symbol>
+<symbol id="gift" viewBox="0 0 24 24"><path d="M2 8h20v4H2zm2 4v9h16v-9M12 21V8C1 8 5-3 12 8c7-11 11 0 0 0"/></symbol>
+<symbol id="truck" viewBox="0 0 24 24"><path d="M2 6h12v11H8m-4 0H2v-6m12-2h4l4 5v3h-2m-4 0h-2M1 9h6"/><circle cx="6" cy="17" r="2"/><circle cx="18" cy="17" r="2"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+</svg>
+<header><div class="wrap row">
+<a class="brand" href="#"><svg><use href="#pie"/></svg><span>Городская пекарня<small>Семейная пекарня пирогов и пиццы</small></span></a>
+<nav id="links"><a href="#menu" data-filter="1">Меню пирогов</a><a href="#menu" data-filter="2">Пицца</a><a href="#offer">Акции</a><a href="#delivery">Доставка и оплата</a><a href="#about">О нас</a><a href="#contacts">Контакты</a></nav>
+<div class="phones"><a href="tel:+79030090184">+7 (903) 009-01-84</a><a href="tel:+79099952306">+7 (909) 995-23-06</a><small>Ежедневно 09:00–21:00</small></div>
+<button id="basket"><svg><use href="#bag"/></svg>Корзина <b id="count">0</b></button>
+<button id="burger" aria-controls="links" aria-expanded="false" aria-label="Меню">☰</button>
+</div></header>
+<main>
+<section class="hero">
+<div class="wrap">
+<div class="badge"><svg><use href="#truck"/></svg>Печём с душой и привозим горячими за 60–90 минут по Москве</div>
+<h1>Настоящие <em>осетинские<br> пироги</em> и домашняя<br> пицца с доставкой<br> домой и в офис</h1>
+<p>Тонкое тесто, много сочной начинки и свежая выпечка прямо из печи. Минимальный заказ — всего от 2 пирогов или пицц.</p>
+<div class="actions"><a class="btn" href="#menu" data-filter="0">Выбрать пироги и пиццу <span>→</span></a><a class="btn outline" href="#offer"><svg><use href="#gift"/></svg>Заказать праздничный сет</a></div>
+</div>
+<div class="photo"><svg class="seal" viewBox="0 0 120 120"><defs><path id="arc" d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/></defs><circle cx="60" cy="60" r="56"/><text><textPath href="#arc" textLength="268">СЕМЕЙНАЯ ПЕКАРНЯ • С 2015 ГОДА • </textPath></text><use href="#pie" x="30" y="30" width="60" height="60"/></svg></div>
+</section>
+<div class="wrap">
+<section id="offer">
+<img src="holiday.jpg" alt="Новогодний набор из пяти пирогов" width="920" style="height:auto">
+<strong><svg><use href="#gift"/></svg> Акция</strong>
+<h2>Новогодний набор</h2>
+<h3>5 осетинских пирогов по 1 кг за <mark>6 500 ₽</mark></h3>
+<p>С мясом, с сыром, с сыром и картошкой, с сыром и свекольными листьями, с вишней.</p>
+<p>Предзаказ на 25–31 декабря. Подтверждение по телефону или предоплатой.</p>
+<button data-add="0">Добавить набор в корзину</button>
+</section>
+<section id="menu"><h2>Наше меню</h2><div id="filters"></div><div id="products"></div></section>
+<section id="delivery"><h2>Простые и честные условия доставки</h2>
+<div class="terms">
+<article><svg><use href="#bag"/></svg><h3>Минимальный заказ</h3>От 2 любых пирогов или пицц. Можно взять по одному или заказать один набор.</article>
+<article><svg><use href="#truck"/></svg><h3>Быстрая доставка</h3>В пределах МКАД — 200 ₽ за 1–1,5 часа. За МКАД — по согласованию с оператором.</article>
+<article><svg><use href="#clock"/></svg><h3>График работы</h3>Принимаем и развозим заказы ежедневно без выходных с 09:00 до 21:00.</article>
+</div><p>Способ оплаты уточните у оператора при подтверждении заказа.</p></section>
+<section id="about"><h2>О нас</h2><p>Мы — семейная «Городская пекарня» в Конькове. Печём осетинские пироги на тонком тесте и домашнюю пиццу. В нашей печи найдётся место и для сытного Фыдджына к обеду, и для пирога с вишней к семейному чаепитию.</p></section>
+<section id="contacts"><div><h2>Контакты</h2>Москва, ул. Островитянова, д. 43<br>Метро Коньково / Беляево<div class="numbers"></div><a href="mailto:datuchapie@gmail.com">datuchapie@gmail.com</a></div>
+<iframe loading="lazy" title="Пекарня на Яндекс Картах" src="https://yandex.ru/map-widget/v1/?text=Москва%2C%20улица%20Островитянова%2C%2043&amp;z=16"></iframe></section>
+</div></main>
+<footer><div class="wrap"><nav></nav><div class="numbers"></div>ООО «МКГ», ИНН 7701920584, КПП 771901001, ОГРН 1117746419559<br>© 2015–2026 «Городская пекарня». Все права защищены</div></footer>
+<dialog aria-labelledby="cartTitle"><div class="row"><h2 id="cartTitle">Корзина</h2><button id="close" aria-label="Закрыть">×</button></div>
+<div id="items"></div><p id="hint" role="status"></p>
+<form hidden>
+<label>Доставка<select id="zone"><option>В пределах МКАД</option><option>За МКАД</option></select></label>
+<div id="total"></div>
+<label>Имя<input name="customer" required pattern=".*\S.*" autocomplete="name"></label>
+<label>Телефон<input type="tel" name="phone" required autocomplete="tel" placeholder="+7 (___) ___-__-__"></label>
+<label>Адрес<input name="address" required pattern=".*\S.*" autocomplete="street-address"></label>
+<label>Комментарий<textarea name="comment" maxlength="400"></textarea></label>
+<button id="order">Подготовить письмо</button>
+<p>Чтобы оформить заказ, отправьте письмо в почтовом приложении. Если оно не открылось, позвоните <a href="tel:+79030090184">+7 (903) 009-01-84</a>.</p>
+</form></dialog>
+</body></html>

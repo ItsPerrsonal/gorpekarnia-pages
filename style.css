@@ -1,0 +1,129 @@
+:root{--ink:#231812;--cream:#faf6f0;--accent:#c85a32;--gold:#e09f3e;--line:#eaded4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;color:var(--ink);background:var(--cream);font:16px/1.55 Inter,Arial,sans-serif}
+.wrap{width:min(90%,1370px);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--accent)}
+svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.row,nav,.brand,.actions,#filters,.step{display:flex;align-items:center;gap:14px}
+.row{justify-content:space-between}
+header{background:white;position:relative;z-index:3;border-bottom:1px solid var(--line)}
+header .row{min-height:96px}
+.brand{font:900 clamp(15px,1.3vw,21px) Montserrat,Arial,sans-serif;text-transform:uppercase;gap:8px;white-space:nowrap;letter-spacing:-.6px}
+.brand svg{color:var(--accent);width:54px;height:54px;stroke-width:3}
+small{display:block;font:400 11px/1.5 Inter,Arial,sans-serif;text-transform:none;color:#74645b;letter-spacing:0}
+nav{font-size:clamp(12px,.97vw,15px);font-weight:600;gap:1.5vw}
+.phones{font-weight:700;font-size:14px;white-space:nowrap}
+.phones a{display:block}
+button,.btn{border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;gap:10px;font:600 15px Inter,Arial,sans-serif;background:var(--accent);color:white;min-height:52px;padding:0 22px;border-radius:14px;cursor:pointer;transition:.18s}
+button:hover,.btn:hover{background:#a94320;color:white}
+button:disabled{opacity:.5;cursor:default}
+#basket{padding:0 16px;min-height:48px;font-size:14px}
+#count{background:white;color:var(--accent);border-radius:50%;min-width:23px;line-height:23px}
+#burger{display:none}
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(55px,5vw,90px) 0}
+.photo{position:absolute;inset:0 5% 0 55%;background:linear-gradient(90deg,var(--cream),transparent 33%),url(dough.jpg) center/105% auto;z-index:-1}
+.badge,strong{display:inline-flex;gap:9px;align-items:center;border-radius:40px;padding:8px 14px;font-size:13px;font-weight:600;color:#a34320;background:#f8e6d7}
+h1,h2,h3{font-family:Montserrat,Arial,sans-serif;line-height:1.13;margin:0;font-weight:800;letter-spacing:-.035em}
+h1{font-size:min(3.83vw,59px);margin:24px 0 20px}
+em{font-style:normal;color:var(--accent)}
+.hero p{font-size:clamp(16px,1.28vw,20px);color:#594b42;max-width:min(41vw,560px);margin:0 0 30px}
+.btn{min-height:58px}
+.btn span{font-size:24px;font-weight:400}
+.outline{color:#b94d28;border-color:var(--accent);background:var(--cream)}
+.seal{position:absolute;width:clamp(105px,9vw,150px);height:auto;bottom:7%;right:9%;background:var(--cream);border-radius:50%;color:#aa4525;transform:rotate(15deg);stroke-width:1}
+.seal text{fill:currentColor;stroke:none;font:bold 10px Arial;letter-spacing:1.2px}
+.seal use{stroke-width:3}
+section:not(.hero){margin:76px 0}
+#offer{margin-top:32px;background:#173e32;color:white;padding:38px 4%;border-radius:28px;display:grid;grid-template-columns:1fr 1.15fr;column-gap:4%;justify-items:start}
+#offer img{width:100%;grid-column:2;grid-row:1/7;align-self:center;border-radius:14px}
+strong{background:var(--gold);color:var(--ink);text-transform:uppercase;letter-spacing:1px;font-size:12px;padding:6px 15px;margin-bottom:14px}
+h2{font-size:clamp(30px,3vw,46px);margin-bottom:26px}
+#offer h2{margin-bottom:10px}
+h3{font-size:21px;margin-bottom:12px}
+mark{background:none;color:#ffca76;white-space:nowrap}
+#offer p{font-size:15px;margin:10px 0;color:#f1eee8}
+#offer button{margin-top:10px}
+#filters{flex-wrap:wrap;margin-bottom:28px}
+#filters button,#burger,#close,.step button{color:var(--ink);background:white;min-height:44px;border-color:var(--line)}
+#filters button[aria-pressed=true]{background:var(--ink);color:white}
+#products,.terms,#contacts{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+article{background:white;border-radius:22px;overflow:hidden;padding:22px;display:flex;flex-direction:column}
+article .food{width:100%;aspect-ratio:470/415;object-fit:contain;margin-bottom:16px;border-radius:14px}
+article h3{font-size:19px;line-height:1.3}
+article .row{margin-top:auto;padding-top:18px}
+article button{padding:0 14px;font-size:14px;min-height:44px}
+article svg{color:var(--accent);width:38px;height:38px;margin-bottom:20px}
+.terms{grid-template-columns:repeat(3,1fr)}
+#about{max-width:800px}
+#contacts{grid-template-columns:2fr 3fr;align-items:center}
+.numbers{margin:16px 0}
+iframe{border:0;border-radius:22px;width:100%;height:310px}
+footer{padding:46px 0;color:white;background:var(--ink);font-size:13px}
+footer small{color:#dbcfc5}
+footer nav{flex-wrap:wrap}
+dialog{border:none;margin:0 0 0 auto;height:100dvh;max-height:none;width:min(460px,100%);max-width:none;padding:26px;color:inherit}
+dialog[open]{animation:slide .22s ease-out}
+@keyframes slide{from{transform:translateX(100%)}}
+dialog::backdrop{background:#23181277}
+body:has(dialog[open]){overflow:hidden}
+dialog h2{font-size:30px;margin:0}
+#close,.step button,#burger{font-size:22px;width:44px;padding:0}
+#items .row{padding:16px 0;border-bottom:1px solid var(--line);font-size:14px}
+#hint{color:#a44320}
+input,textarea,select{display:block;margin:5px 0 15px;padding:12px;width:100%;border:1px solid #d5c6bb;border-radius:10px;background:white;color:inherit;font:16px Inter,Arial,sans-serif}
+form{font-size:14px}
+#total{font-size:17px;margin-bottom:18px}
+#order{width:100%}
+@media(max-width:1250px){
+#burger{display:flex}
+header nav{display:none;position:absolute;top:100%;left:0;width:100%;background:white;padding:24px;font-size:16px;gap:18px}
+header nav.open{display:flex;flex-direction:column}
+header .phones{margin-left:auto}
+.btn{font-size:13px;padding:0 13px}
+#products{grid-template-columns:repeat(3,1fr)}
+.badge{max-width:46%}
+}
+@media(max-width:960px){
+#products{grid-template-columns:repeat(2,1fr)}
+.actions{align-items:flex-start;flex-direction:column}
+
+#offer{display:block;padding:24px}#offer img{margin-bottom:20px}
+.terms{grid-template-columns:1fr}
+}
+@media(max-width:740px){
+header .phones{display:none}
+header .row{min-height:74px}
+.brand svg{width:42px;height:42px}
+.brand small{font-size:10px}
+#basket{position:fixed;bottom:14px;right:5%;box-shadow:0 4px 20px #23181244}
+.hero{padding:28px 0 0}
+.photo{position:relative;inset:auto;aspect-ratio:1.47;background-size:cover,105% auto;margin-top:8px;background-image:linear-gradient(var(--cream),transparent 24%),url(dough.jpg)}
+.seal{width:88px;right:5%}
+.badge{max-width:100%;font-size:12px;border-radius:16px}
+h1{font-size:clamp(28px,7vw,46px);margin:18px 0}
+h1 br{display:none}
+.hero p{max-width:none;margin-bottom:20px}
+.actions{gap:10px}
+.btn{width:100%;font-size:14px;min-height:50px}
+
+#offer p{max-width:none}
+section:not(.hero){margin:48px 0}
+#filters{gap:6px}
+#filters button{font-size:13px;padding:0 10px}
+#contacts{grid-template-columns:1fr}
+footer{padding-bottom:90px}
+footer nav{gap:14px}
+}
+@media(max-width:570px){#products{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}dialog[open]{animation:none}}
+
+
+.caption{margin:-8px 0 10px}
+#products article{min-width:0}
+.ingredients{font-size:14px;color:#62544b;margin:0 0 18px;line-height:1.55}
+#products select,.diameter{margin:auto 0 0;font-size:15px}
+#products .row{margin-top:0;gap:6px;flex-wrap:wrap}
+#products .row b{white-space:nowrap}
+#products select{cursor:pointer;background:var(--cream)}
